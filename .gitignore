@@ -1,0 +1,14 @@
+# SAM model weights (downloaded by the notebook, ~2.5 GB)
+*.pth
+
+# Local data and generated results
+data/
+results/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
